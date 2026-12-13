@@ -22,4 +22,4 @@ Most tools for sensitive PDFs, CAD drawings, clinical cohorts, and SQL migration
 - General, support, and security: `hello@romilly.dev`
 - Commercial licensing: `licenses@romilly.dev`
 - X: [@romillydev](https://x.com/romillydev)
-- Wave 1 rollout: releasing two local-first open-source repos per week alongside anonymized engineering and compliance data write-ups.
+- Rollout: open-sourcing local-first repos as each release is ready, alongside anonymized engineering and compliance data write-ups.

@@ -1,30 +1,23 @@
 # romillydev
 
-> **Zero-Upload · Local-First Software**  
-> Sensitive documents, CAD drawings, clinical cohorts, and SQL schemas shouldn't leave your machine—and shouldn't cost $50–$500/mo in cloud SaaS rent.
+Local-first software that runs in your browser, IDE, or your own Cloudflare account with zero file uploads.
 
-Every browser and IDE tool here follows one verifiable rule: **open Chrome DevTools → Network (or inspect the bytecode) and watch `0 B` leave your machine.**
+Most tools for sensitive PDFs, CAD drawings, clinical cohorts, and SQL migrations either ask you to upload files to a remote server or charge $50-$500/mo for work your own machine can finish locally. Every browser and IDE tool here can be checked directly: open Chrome DevTools Network (or inspect the compiled bytecode) and verify that `0 B` leaves your machine.
 
----
+## Projects
 
-### What I Build
+- **Rust/WASM and ONNX:** Binary PDF/UA-1 structural tagging and Matterhorn 1.1 checking (`TagWeir`)
+- **Browser workbenches:** Pixel-rasterized PDF redaction (`InkScrub PDF`), DXF/STL/SVG/Gerber DFM inspection (`KerfWeir`), HIPAA Safe Harbor + HL7 FHIR R4 + `k`-anonymity (`CohortWeir`)
+- **MV3 browser extensions:** Pre-paint `document_start` screen-share blur (`ClearVeil`), ad-free Figma pixel overlay and Tailwind/WCAG token extraction (`TokenSpec`)
+- **Offline JetBrains IDE linters (Kotlin):** Zero-downtime SQL DDL lock-hazard linting (`LockLint SQL`), CI/CD supply-chain and runner FinOps linting (`ActionWeir`)
+- **Self-hosted edge infrastructure:** Single-file MIT Cloudflare Worker + D1 + R2 license and release proxy (`LicenRelay`)
 
-- **Rust / WebAssembly & WebGPU/ONNX** — Binary PDF/UA-1 structural tagging (`TagWeir`), deterministic compliance engines
-- **Zero-Upload Browser Workbenches** — Pixel-rasterized PDF redaction (`InkScrub PDF`), CAD/CAM/Gerber DFM (`KerfWeir`), HIPAA Safe Harbor + FHIR R4 + `k`-anonymity (`CohortWeir`)
-- **Zero-Telemetry MV3 Extensions** — Pre-paint `document_start` screen-share redaction (`ClearVeil`), ad-free pixel overlay & Tailwind/WCAG token extraction (`TokenSpec`)
-- **Offline JetBrains IDE Linters (Kotlin)** — Zero-downtime SQL DDL lock-hazard linting (`LockLint SQL`) & CI/CD supply-chain/FinOps linting (`ActionWeir`)
-- **Self-Hostable Edge Infrastructure** — Drop-in MIT Cloudflare Workers + D1 + R2 license & release proxy (`LicenRelay`)
+## Licensing
 
----
+- Infrastructure and CLI tools: `MIT`
+- Full browser workbenches, extensions, and IDE linters: `AGPL-3.0-or-later`, with a commercial dual-license available for proprietary embedding or non-AGPL redistribution
 
-### Licensing Model
+## Updates
 
-- **Infrastructure & CLI wedges:** `MIT`
-- **Full browser workbenches, extensions & IDE linters:** `AGPL-3.0-or-later` + Commercial Dual-License (for proprietary embedding or non-AGPL redistribution)
-
----
-
-### Follow Along
-
-- **X / Twitter:** [@romillydev](https://x.com/romillydev)
-- **Wave-1 Rollout:** Dropping 2 verified local-first open-source repos per week alongside anonymized engineering & compliance data breakdowns.
+- X: [@romillydev](https://x.com/romillydev)
+- Wave 1 rollout: releasing two local-first open-source repos per week alongside anonymized engineering and compliance data write-ups.

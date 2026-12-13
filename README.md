@@ -15,9 +15,11 @@ Most tools for sensitive PDFs, CAD drawings, clinical cohorts, and SQL migration
 ## Licensing
 
 - Infrastructure and CLI tools: `MIT`
-- Full browser workbenches, extensions, and IDE linters: `AGPL-3.0-or-later`, with a commercial dual-license available for proprietary embedding or non-AGPL redistribution
+- Full browser workbenches, extensions, and IDE linters: `AGPL-3.0-or-later`, with a commercial dual-license available for proprietary embedding or non-AGPL redistribution (`licenses@romilly.dev`)
 
-## Updates
+## Contact and updates
 
+- General, support, and security: `hello@romilly.dev`
+- Commercial licensing: `licenses@romilly.dev`
 - X: [@romillydev](https://x.com/romillydev)
 - Wave 1 rollout: releasing two local-first open-source repos per week alongside anonymized engineering and compliance data write-ups.
